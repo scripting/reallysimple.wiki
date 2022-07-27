@@ -1,0 +1,1 @@
+A place for @gwthompson and others to explain the weirdness we're seeing with an Etsy feed.
