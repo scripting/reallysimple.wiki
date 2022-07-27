@@ -1,5 +1,3 @@
-# Welcome!
-
 Welcome to the reallysimple wiki!
  
 A place to accumulate info about feeds, 20 years after RSS 2.0.
